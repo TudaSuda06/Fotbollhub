@@ -1,0 +1,9 @@
+{
+  "name": "ФутболХаб — независимый футбольный центр",
+  "short_name": "ФутболХаб",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "lang": "ru"
+}
